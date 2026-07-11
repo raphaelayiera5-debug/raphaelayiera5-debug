@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0f1c2f"/>
+  <rect x="60" y="70" width="680" height="460" rx="24" fill="#13253d" stroke="#51c0ff" stroke-width="4"/>
+  <circle cx="265" cy="260" r="95" fill="#51c0ff" fill-opacity="0.8"/>
+  <rect x="400" y="190" width="220" height="140" rx="16" fill="#7c6cff" fill-opacity="0.85"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#f5f7fb">Upload your image</text>
+</svg>

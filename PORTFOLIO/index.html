@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raphael Ayiera Njeri | Creative & Growth Professional</title>
+    <meta
+      name="description"
+      content="Professional portfolio highlighting graphic design, virtual assistance, digital marketing, trading insight, and video editing services."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a href="#home" class="logo">Raphael Ayiera Njeri</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content container" id="home">
+        <div class="hero-text">
+          <p class="eyebrow">Creative professional • Growth-focused • Reliable support</p>
+          <h1>I help brands and businesses grow with strategy, creativity, and execution.</h1>
+          <p class="lead">
+            I offer a mix of design, admin support, digital marketing, trading insight,
+            and video editing to help clients stand out and move faster.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">Explore My Skills</a>
+            <a href="#contact" class="btn btn-secondary">Let’s Work Together</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Profile summary">
+          <img class="profile-photo clickable" src="images/raphael-profile.jpeg" alt="Raphael Ayiera Njeri" data-title="Raphael Ayiera Njeri" data-description="Creative professional — visual communication, virtual support, digital marketing, trading insight, and video editing." />
+          <h2>What I bring</h2>
+          <ul>
+            <li>Creative visual communication</li>
+            <li>Efficient virtual support</li>
+            <li>Smart digital marketing execution</li>
+            <li>Analytical trading insight</li>
+            <li>Professional video editing</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="about container" id="about">
+        <div>
+          <p class="section-label">About Me</p>
+          <h2>Versatile skills that support brands, businesses, and personal projects.</h2>
+        </div>
+        <p>
+          I combine creativity with organization and strategy to deliver meaningful work across
+          design, operations, growth, and content. Whether you need polished visuals, reliable
+          support, or a stronger online presence, I can help you turn ideas into results.
+        </p>
+      </section>
+
+      <section class="services container" id="services">
+        <p class="section-label">Skills I Offer</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Graphic Design</h3>
+            <p>Brand visuals, social media creatives, flyers, posters, and polished design assets.</p>
+          </article>
+          <article class="card">
+            <h3>Virtual Assistant</h3>
+            <p>Administrative support, scheduling, research, inbox organization, and task management.</p>
+          </article>
+          <article class="card">
+            <h3>Digital Marketing Manager</h3>
+            <p>Campaign planning, content strategy, audience growth, and online brand positioning.</p>
+          </article>
+          <article class="card">
+            <h3>Trading</h3>
+            <p>Market analysis, trading research, risk awareness, and decision support with discipline.</p>
+          </article>
+          <article class="card">
+            <h3>Video Editing</h3>
+            <p>Short-form content, reels, promotional videos, and engaging edits for digital platforms.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="portfolio-images container" aria-label="Portfolio images">
+        <p class="section-label">Sample Work</p>
+        <h2>Upload your best visuals here</h2>
+        <div class="image-grid">
+          <figure class="thumb">
+            <img class="work-thumb clickable" src="images/portfolio preview.jpeg" alt="Brand Portrait" data-title="Brand Portrait" data-description="Profile and branding portrait." />
+            <figcaption>
+              <strong>Brand Portrait</strong>
+              <span class="caption-desc">Profile and branding portrait</span>
+            </figcaption>
+          </figure>
+          <figure class="thumb">
+            <img class="work-thumb clickable" src="images/placeholder2.svg" alt="Design Mockup" data-title="Design Mockup" data-description="Social post and ad design mockup." />
+            <figcaption>
+              <strong>Design Mockup</strong>
+              <span class="caption-desc">Social post and ad design mockup</span>
+            </figcaption>
+          </figure>
+          <figure class="thumb">
+            <img class="work-thumb clickable" src="images/placeholder3.svg" alt="Video Thumbnail" data-title="Video Thumbnail" data-description="Thumbnail / cover for short-form video." />
+            <figcaption>
+              <strong>Video Thumbnail</strong>
+              <span class="caption-desc">Thumbnail / cover for short-form video</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="video-showcase container" aria-label="Featured portfolio teaser video">
+        <p class="section-label">Featured Video</p>
+        <div class="video-card">
+          <div class="video-copy">
+            <h2>Portfolio teaser reel</h2>
+            <p>
+              This short preview highlights your branding, design, and content work in a polished,
+              scroll-stopping format.
+            </p>
+            <a href="#contact" class="btn btn-primary">Book a Custom Reel</a>
+          </div>
+          <div class="video-player-wrap">
+            <video class="video-player" controls playsinline preload="metadata" poster="images/placeholder3.svg">
+              <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact container" id="contact">
+        <h2>Ready to build something great?</h2>
+        <p>Let’s connect and bring your ideas to life through smart strategy and creative execution.</p>
+        <a href="mailto:raphaelayiera5@gmail.com" class="btn btn-primary">Contact Me</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Raphael Ayiera Njeri. All rights reserved.</p>
+    </footer>
+
+    <div id="previewOverlay" class="preview-overlay" aria-hidden="true">
+      <div class="preview-backdrop"></div>
+      <div class="preview-panel" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button id="previewClose" class="preview-close" aria-label="Close preview">×</button>
+        <div class="preview-body">
+          <img id="previewImage" src="" alt="" />
+          <div class="preview-meta">
+            <h3 id="previewTitle"></h3>
+            <p id="previewDescription"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

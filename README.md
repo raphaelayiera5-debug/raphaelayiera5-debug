@@ -1,16 +1,30 @@
-## Hi there 👋
+# Raphael Ayiera Njeri Portfolio
 
-<!--
-**raphaelayiera5-debug/raphaelayiera5-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This repository contains a simple personal portfolio website built with HTML, CSS, and JavaScript.
 
-Here are some ideas to get you started:
+## Features
+- Clean and modern landing page
+- About section and services overview
+- Sample work gallery
+- Featured video section
+- Contact section with email link
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Project Structure
+- index.html — main page
+- css/style.css — styling
+- js/script.js — small interactive behavior
+- images/ — portfolio images and media assets
+
+## How to View Locally
+Open index.html in your browser, or serve the folder with any simple local server.
+
+## Publish on GitHub Pages
+1. Push this repository to GitHub.
+2. Open the repository on GitHub.
+3. Go to Settings > Pages.
+4. Choose the main branch as the source.
+5. Your site will be available at:
+   https://your-username.github.io/your-repository-name/
+
+## Contact
+For inquiries, email: raphaelayiera5@gmail.com
