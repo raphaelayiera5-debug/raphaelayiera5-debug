@@ -1,30 +1,36 @@
-# Raphael Ayiera Njeri Portfolio
+# Hi, I'm Raphael Ayiera 👋
 
-This repository contains a simple personal portfolio website built with HTML, CSS, and JavaScript.
+### IT Support | Network Administration | Software Development
 
-## Features
-- Clean and modern landing page
-- About section and services overview
-- Sample work gallery
-- Featured video section
-- Contact section with email link
+I'm an Information Technology student passionate about technology, software development, networking, and solving real-world IT problems.
 
-## Project Structure
-- index.html — main page
-- css/style.css — styling
-- js/script.js — small interactive behavior
-- images/ — portfolio images and media assets
+I enjoy building practical solutions, troubleshooting computer systems, and continuously developing my technical skills.
 
-## How to View Locally
-Open index.html in your browser, or serve the folder with any simple local server.
+### 🛠️ Technical Skills
 
-## Publish on GitHub Pages
-1. Push this repository to GitHub.
-2. Open the repository on GitHub.
-3. Go to Settings > Pages.
-4. Choose the main branch as the source.
-5. Your site will be available at:
-   https://your-username.github.io/your-repository-name/
+- **Programming:** PHP, Python, JavaScript, Kotlin
+- **Web Development:** HTML, CSS, PHP
+- **Database:** MySQL
+- **Tools:** VS Code, Android Studio, XAMPP, Git, GitHub
+- **IT Support:** Computer installation, printer configuration, network troubleshooting
+- **Networking:** Network configuration, Ethernet cabling and troubleshooting
 
-## Contact
-For inquiries, email: raphaelayiera5@gmail.com
+### 🚀 Featured Projects
+
+1. **Utumishi University Management System** – A web-based university management platform developed using PHP and MySQL.
+2. **DailyFlowTracker** – An Android application project for managing daily routines and habits.
+3. **IT Support & Networking** – Practical experience in computer maintenance, network troubleshooting, and technical support.
+
+### 🎯 Current Learning Goals
+
+- IT Support and Network Administration
+- Cybersecurity fundamentals
+- Backend and frontend development
+- Android application development
+- Robotics and automation
+
+### 📫 Connect With Me
+
+- GitHub: [raphaelayiera5-debug](https://github.com/raphaelayiera5-debug)
+
+*Learning, building, troubleshooting, and improving every day.*
