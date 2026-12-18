@@ -55,6 +55,12 @@ img {
 .nav-links a {
   color: var(--muted);
   text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
 }
 
 .nav-links a:hover {
@@ -172,6 +178,70 @@ h1 {
   margin: 0;
 }
 
+.projects,
+.experience,
+.learning {
+  padding: 2rem 0 3rem;
+}
+
+.project-grid,
+.timeline-grid,
+.learning-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.timeline-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-card,
+.timeline-card,
+.learning-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 230px;
+  padding: 1.35rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.timeline-card,
+.learning-card {
+  min-height: 180px;
+}
+
+.project-card p,
+.timeline-card p,
+.learning-card p {
+  color: var(--muted);
+}
+
+.project-type {
+  color: var(--accent) !important;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.text-link {
+  align-self: flex-start;
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+  margin-top: 1rem;
+}
+
+.text-link:hover {
+  color: var(--accent);
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -287,7 +357,7 @@ h1 {
 .thumb:hover .overlay { opacity: 1; }
 
 /* Preview overlay */
-.preview-overlay { 
+.preview-overlay {
   position: fixed;
   inset: 0;
   display: none;
@@ -295,7 +365,7 @@ h1 {
   justify-content: center;
   z-index: 1200;
 }
-.preview-overlay.open { 
+.preview-overlay.open {
   display: flex;
 }
 .preview-backdrop {
@@ -349,6 +419,14 @@ h1 {
   margin-bottom: 2rem;
 }
 
+.contact-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
 .footer {
   text-align: center;
   color: var(--muted);
@@ -360,6 +438,9 @@ h1 {
   .about,
   .card-grid,
   .image-grid,
+  .project-grid,
+  .timeline-grid,
+  .learning-grid,
   .video-card {
     grid-template-columns: 1fr;
   }
