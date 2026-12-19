@@ -3,14 +3,13 @@
 This repository contains a simple personal portfolio website built with HTML, CSS, and JavaScript.
 
 ## Features
-- Clean and modern landing page
-- About section and services overview
-- Sample work gallery
-- Featured video section
-- Contact section with email link
+- Profile dashboard with links to separate information pages
+- Separate pages for skills, education, experience, projects, gallery, learning, and contact
 
 ## Project Structure
-- index.html — main page
+- index.html — redirects visitors to the dashboard
+- dashboard.html — profile summary and links to portfolio detail pages
+- pages/ — separate pages for profile, skills, education, experience, projects, gallery, learning, and contact
 - css/style.css — styling
 - js/script.js — small interactive behavior
 - images/ — portfolio images and media assets

@@ -24,6 +24,26 @@ img {
   max-width: 100%;
 }
 
+.icon-library {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.icon {
+  display: inline-block;
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: middle;
+}
+
 .container {
   width: min(1120px, calc(100% - 2rem));
   margin: 0 auto;
@@ -31,6 +51,12 @@ img {
 
 .hero {
   padding-bottom: 4rem;
+  min-height: 620px;
+  background:
+    linear-gradient(90deg, rgba(7, 17, 31, 0.96) 0%, rgba(7, 17, 31, 0.82) 48%, rgba(7, 17, 31, 0.46) 100%),
+    linear-gradient(0deg, rgba(7, 17, 31, 0.72), rgba(7, 17, 31, 0.08)),
+    url("../images/kabarak-university.jpg") center 58% / cover no-repeat;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .nav {
@@ -49,6 +75,8 @@ img {
 
 .nav-links {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
 }
 
@@ -65,6 +93,128 @@ img {
 
 .nav-links a:hover {
   color: var(--text);
+}
+
+.nav-links a[aria-current="page"] {
+  color: var(--accent);
+}
+
+.dashboard-page {
+  min-height: 100vh;
+}
+
+.dashboard-main {
+  padding: 2rem 0 4rem;
+}
+
+.dashboard-intro {
+  max-width: 760px;
+  margin: 2rem 0;
+}
+
+.dashboard-intro h1 {
+  margin-top: 0.5rem;
+}
+
+.dashboard-intro p:last-child {
+  color: var(--muted);
+}
+
+.dashboard-profile {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+  padding: 1.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard-profile-image {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 3px solid rgba(81, 192, 255, 0.55);
+  border-radius: 50%;
+}
+
+.dashboard-profile-copy h2 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.dashboard-profile-copy > p:not(.project-type) {
+  max-width: 700px;
+  color: var(--muted);
+}
+
+.dashboard-profile .hero-actions {
+  margin-top: 1rem;
+}
+
+.dashboard-section {
+  margin-top: 3rem;
+}
+
+.dashboard-section > h2 {
+  margin-bottom: 1.25rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1rem;
+}
+
+.dashboard-card {
+  display: flex;
+  min-height: 220px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(81, 192, 255, 0.55);
+}
+
+.dashboard-card .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+.dashboard-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.dashboard-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.dashboard-card p {
+  flex: 1;
+  color: var(--muted);
+}
+
+.dashboard-detail-card {
+  color: inherit;
+  text-decoration: none;
+}
+
+.dashboard-card .text-link {
+  margin-top: 0.5rem;
 }
 
 .hero-content {
@@ -109,7 +259,9 @@ h1 {
 }
 
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   padding: 0.9rem 1.2rem;
   border-radius: 999px;
   text-decoration: none;
@@ -215,6 +367,24 @@ h1 {
   min-height: 180px;
 }
 
+.police-timeline-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(7, 17, 31, 0.94), rgba(7, 17, 31, 0.72)),
+    url("../images/kenya-police-vigilance-house.jpeg") center 48% / cover no-repeat;
+}
+
+.kabarak-timeline-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(7, 17, 31, 0.94), rgba(7, 17, 31, 0.68)),
+    url("../images/kabarak-university.jpg") center 64% / cover no-repeat;
+}
+
 .project-card p,
 .timeline-card p,
 .learning-card p {
@@ -222,6 +392,9 @@ h1 {
 }
 
 .project-type {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   color: var(--accent) !important;
   font-size: 0.78rem;
   font-weight: 700;
@@ -252,6 +425,18 @@ h1 {
 .card {
   padding: 1.25rem;
   border-radius: 18px;
+}
+
+.card h3,
+.learning-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.card h3 .icon,
+.learning-card h3 .icon {
+  color: var(--accent);
 }
 
 .card p {
@@ -434,6 +619,21 @@ h1 {
 }
 
 @media (max-width: 860px) {
+  .hero {
+    min-height: auto;
+    background-position: center 58%;
+  }
+
+  .dashboard-profile {
+    grid-template-columns: 130px minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .dashboard-profile-image {
+    width: 130px;
+    height: 130px;
+  }
+
   .hero-content,
   .about,
   .card-grid,
@@ -454,5 +654,10 @@ h1 {
 
   .hero-content {
     padding-top: 1.5rem;
+  }
+
+  .dashboard-profile {
+    grid-template-columns: 1fr;
+    justify-items: start;
   }
 }
